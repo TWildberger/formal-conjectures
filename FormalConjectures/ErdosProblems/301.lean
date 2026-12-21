@@ -103,6 +103,16 @@ theorem erdos_301.variants.upper_twenty_five_twenty_eighths (f : ℕ → ℕ)
     ∀ᶠ N : ℕ in atTop, (f N : ℝ) ≤ ((25 : ℝ) / 28 + ε) * N := by
   sorry
 
+/--
+Smooth-divisor tiling over $(2^4, 3^2, 5^2)$-fibers gives the sharpened upper bound
+$$f(N) \leq (17/20 + o(1))N.$$
+-/
+@[category research solved, AMS 11]
+theorem erdos_301.variants.upper_seventeen_twentieths (f : ℕ → ℕ)
+    (hf : ∀ N, IsMaxNoUnitFractionSumCard N (f N)) (ε : ℝ) (hε : 0 < ε) :
+    ∀ᶠ N : ℕ in atTop, (f N : ℝ) ≤ ((17 : ℝ) / 20 + ε) * N := by
+  sorry
+
 /-- The empty set trivially satisfies `NoUnitFractionSum`. -/
 @[category test, AMS 11]
 theorem noUnitFractionSum_empty : NoUnitFractionSum ∅ := by
